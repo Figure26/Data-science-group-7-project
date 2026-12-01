@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config xmlns="http://www.knime.org/2008/09/XMLConfig" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.knime.org/2008/09/XMLConfig http://www.knime.org/XMLConfig_2008_09.xsd" key="settings.xml">
+    <entry key="node_file" type="xstring" value="settings.xml"/>
+    <config key="flow_stack"/>
+    <config key="internal_node_subsettings">
+        <entry key="memory_policy" type="xstring" value="CacheSmallInMemory"/>
+    </config>
+    <config key="model">
+        <config key="column-filter">
+            <entry key="filter-type" type="xstring" value="STANDARD"/>
+            <config key="included_names">
+                <entry key="array-size" type="xint" value="13"/>
+                <entry key="0" type="xstring" value="fav_won"/>
+                <entry key="1" type="xstring" value="fav_prob"/>
+                <entry key="2" type="xstring" value="pass_diff"/>
+                <entry key="3" type="xstring" value="foul_diff"/>
+                <entry key="4" type="xstring" value="free_kick_diff"/>
+                <entry key="5" type="xstring" value="shot_diff"/>
+                <entry key="6" type="xstring" value="shot_on_target_diff"/>
+                <entry key="7" type="xstring" value="shot_in_box_diff"/>
+                <entry key="8" type="xstring" value="pass_final_third_diff"/>
+                <entry key="9" type="xstring" value="duel_won_diff"/>
+                <entry key="10" type="xstring" value="high_recovery_diff"/>
+                <entry key="11" type="xstring" value="red_card_diff"/>
+                <entry key="12" type="xstring" value="pass_acc_diff"/>
+            </config>
+            <config key="excluded_names">
+                <entry key="array-size" type="xint" value="41"/>
+                <entry key="0" type="xstring" value="matchId"/>
+                <entry key="1" type="xstring" value="favTeamId"/>
+                <entry key="2" type="xstring" value="undTeamId"/>
+                <entry key="3" type="xstring" value="teamId"/>
+                <entry key="4" type="xstring" value="Pass"/>
+                <entry key="5" type="xstring" value="Duel"/>
+                <entry key="6" type="xstring" value="Foul"/>
+                <entry key="7" type="xstring" value="Free Kick"/>
+                <entry key="8" type="xstring" value="Shot"/>
+                <entry key="9" type="xstring" value="Save attempt"/>
+                <entry key="10" type="xstring" value="Others on the ball"/>
+                <entry key="11" type="xstring" value="Interruption"/>
+                <entry key="12" type="xstring" value="Goalkeeper leaving line"/>
+                <entry key="13" type="xstring" value="Offside"/>
+                <entry key="14" type="xstring" value="shot_on_target"/>
+                <entry key="15" type="xstring" value="shot_in_box"/>
+                <entry key="16" type="xstring" value="pass_accurate"/>
+                <entry key="17" type="xstring" value="pass_final_3rd"/>
+                <entry key="18" type="xstring" value="duel_won"/>
+                <entry key="19" type="xstring" value="high_recovery"/>
+                <entry key="20" type="xstring" value="red_card"/>
+                <entry key="21" type="xstring" value="pass_acc"/>
+                <entry key="22" type="xstring" value="teamId_und"/>
+                <entry key="23" type="xstring" value="Pass_und"/>
+                <entry key="24" type="xstring" value="Duel_und"/>
+                <entry key="25" type="xstring" value="Foul_und"/>
+                <entry key="26" type="xstring" value="Free Kick_und"/>
+                <entry key="27" type="xstring" value="Shot_und"/>
+                <entry key="28" type="xstring" value="Save attempt_und"/>
+                <entry key="29" type="xstring" value="Others on the ball_und"/>
+                <entry key="30" type="xstring" value="Interruption_und"/>
+                <entry key="31" type="xstring" value="Goalkeeper leaving line_und"/>
+                <entry key="32" type="xstring" value="Offside_und"/>
+                <entry key="33" type="xstring" value="shot_on_target_und"/>
+                <entry key="34" type="xstring" value="shot_in_box_und"/>
+                <entry key="35" type="xstring" value="pass_accurate_und"/>
+                <entry key="36" type="xstring" value="pass_final_3rd_und"/>
+                <entry key="37" type="xstring" value="duel_won_und"/>
+                <entry key="38" type="xstring" value="high_recovery_und"/>
+                <entry key="39" type="xstring" value="red_card_und"/>
+                <entry key="40" type="xstring" value="pass_acc_und"/>
+            </config>
+            <entry key="enforce_option" type="xstring" value="EnforceExclusion"/>
+            <config key="name_pattern">
+                <entry key="pattern" type="xstring" value=""/>
+                <entry key="caseSensitive" type="xboolean" value="true"/>
+                <entry key="excludeMatching" type="xboolean" value="false"/>
+                <entry key="type" type="xstring" value="Wildcard"/>
+            </config>
+            <config key="datatype">
+                <config key="typelist"/>
+            </config>
+        </config>
+    </config>
+    <config key="variables"/>
+    <entry key="customDescription" type="xstring" isnull="true" value=""/>
+    <entry key="state" type="xstring" value="EXECUTED"/>
+    <entry key="factory" type="xstring" value="org.knime.base.node.preproc.filter.column.DataColumnSpecFilterNodeFactory"/>
+    <entry key="node-name" type="xstring" value="Column Filter"/>
+    <entry key="node-bundle-name" type="xstring" value="KNIME Base Nodes"/>
+    <entry key="node-bundle-symbolic-name" type="xstring" value="org.knime.base"/>
+    <entry key="node-bundle-vendor" type="xstring" value="KNIME AG, Zurich, Switzerland"/>
+    <entry key="node-bundle-version" type="xstring" value="5.12.1.v202611091056"/>
+    <entry key="node-feature-name" type="xstring" value="KNIME Base nodes"/>
+    <entry key="node-feature-symbolic-name" type="xstring" value="org.knime.features.base.feature.group"/>
+    <entry key="node-feature-vendor" type="xstring" value="KNIME AG, Zurich, Switzerland"/>
+    <entry key="node-feature-version" type="xstring" value="5.12.1.v202611091056"/>
+    <config key="factory_settings"/>
+    <entry key="name" type="xstring" value="Column Filter"/>
+    <entry key="hasContent" type="xboolean" value="true"/>
+    <entry key="isInactive" type="xboolean" value="false"/>
+    <config key="ports">
+        <config key="port_1">
+            <entry key="index" type="xint" value="1"/>
+            <entry key="port_spec_class" type="xstring" value="org.knime.core.data.DataTableSpec"/>
+            <entry key="port_object_class" type="xstring" value="org.knime.core.node.BufferedDataTable"/>
+            <entry key="port_object_summary" type="xstring" value="Rows: 380, Cols: 13"/>
+            <entry key="port_dir_location" type="xstring" value="port_1"/>
+        </config>
+    </config>
+    <config key="filestores">
+        <entry key="file_store_location" type="xstring" isnull="true" value=""/>
+        <entry key="file_store_id" type="xstring" value="f3a8af39-34e1-445f-8617-01a91e545d4f"/>
+    </config>
+</config>
