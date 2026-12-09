@@ -9,7 +9,7 @@
         <config key="column-filter">
             <entry key="filter-type" type="xstring" value="STANDARD"/>
             <config key="included_names">
-                <entry key="array-size" type="xint" value="13"/>
+                <entry key="array-size" type="xint" value="11"/>
                 <entry key="0" type="xstring" value="fav_won"/>
                 <entry key="1" type="xstring" value="fav_prob"/>
                 <entry key="2" type="xstring" value="pass_diff"/>
@@ -18,14 +18,12 @@
                 <entry key="5" type="xstring" value="shot_diff"/>
                 <entry key="6" type="xstring" value="shot_on_target_diff"/>
                 <entry key="7" type="xstring" value="shot_in_box_diff"/>
-                <entry key="8" type="xstring" value="pass_final_third_diff"/>
-                <entry key="9" type="xstring" value="duel_won_diff"/>
-                <entry key="10" type="xstring" value="high_recovery_diff"/>
-                <entry key="11" type="xstring" value="red_card_diff"/>
-                <entry key="12" type="xstring" value="pass_acc_diff"/>
+                <entry key="8" type="xstring" value="duel_won_diff"/>
+                <entry key="9" type="xstring" value="red_card_diff"/>
+                <entry key="10" type="xstring" value="pass_acc_diff"/>
             </config>
             <config key="excluded_names">
-                <entry key="array-size" type="xint" value="41"/>
+                <entry key="array-size" type="xint" value="37"/>
                 <entry key="0" type="xstring" value="matchId"/>
                 <entry key="1" type="xstring" value="favTeamId"/>
                 <entry key="2" type="xstring" value="undTeamId"/>
@@ -43,30 +41,26 @@
                 <entry key="14" type="xstring" value="shot_on_target"/>
                 <entry key="15" type="xstring" value="shot_in_box"/>
                 <entry key="16" type="xstring" value="pass_accurate"/>
-                <entry key="17" type="xstring" value="pass_final_3rd"/>
-                <entry key="18" type="xstring" value="duel_won"/>
-                <entry key="19" type="xstring" value="high_recovery"/>
-                <entry key="20" type="xstring" value="red_card"/>
-                <entry key="21" type="xstring" value="pass_acc"/>
-                <entry key="22" type="xstring" value="teamId_und"/>
-                <entry key="23" type="xstring" value="Pass_und"/>
-                <entry key="24" type="xstring" value="Duel_und"/>
-                <entry key="25" type="xstring" value="Foul_und"/>
-                <entry key="26" type="xstring" value="Free Kick_und"/>
-                <entry key="27" type="xstring" value="Shot_und"/>
-                <entry key="28" type="xstring" value="Save attempt_und"/>
-                <entry key="29" type="xstring" value="Others on the ball_und"/>
-                <entry key="30" type="xstring" value="Interruption_und"/>
-                <entry key="31" type="xstring" value="Goalkeeper leaving line_und"/>
-                <entry key="32" type="xstring" value="Offside_und"/>
-                <entry key="33" type="xstring" value="shot_on_target_und"/>
-                <entry key="34" type="xstring" value="shot_in_box_und"/>
-                <entry key="35" type="xstring" value="pass_accurate_und"/>
-                <entry key="36" type="xstring" value="pass_final_3rd_und"/>
-                <entry key="37" type="xstring" value="duel_won_und"/>
-                <entry key="38" type="xstring" value="high_recovery_und"/>
-                <entry key="39" type="xstring" value="red_card_und"/>
-                <entry key="40" type="xstring" value="pass_acc_und"/>
+                <entry key="17" type="xstring" value="duel_won"/>
+                <entry key="18" type="xstring" value="red_card"/>
+                <entry key="19" type="xstring" value="pass_acc"/>
+                <entry key="20" type="xstring" value="teamId_und"/>
+                <entry key="21" type="xstring" value="Pass_und"/>
+                <entry key="22" type="xstring" value="Duel_und"/>
+                <entry key="23" type="xstring" value="Foul_und"/>
+                <entry key="24" type="xstring" value="Free Kick_und"/>
+                <entry key="25" type="xstring" value="Shot_und"/>
+                <entry key="26" type="xstring" value="Save attempt_und"/>
+                <entry key="27" type="xstring" value="Others on the ball_und"/>
+                <entry key="28" type="xstring" value="Interruption_und"/>
+                <entry key="29" type="xstring" value="Goalkeeper leaving line_und"/>
+                <entry key="30" type="xstring" value="Offside_und"/>
+                <entry key="31" type="xstring" value="shot_on_target_und"/>
+                <entry key="32" type="xstring" value="shot_in_box_und"/>
+                <entry key="33" type="xstring" value="pass_accurate_und"/>
+                <entry key="34" type="xstring" value="duel_won_und"/>
+                <entry key="35" type="xstring" value="red_card_und"/>
+                <entry key="36" type="xstring" value="pass_acc_und"/>
             </config>
             <entry key="enforce_option" type="xstring" value="EnforceExclusion"/>
             <config key="name_pattern">
@@ -81,6 +75,21 @@
         </config>
     </config>
     <config key="variables"/>
+    <config key="nodeAnnotation">
+        <entry key="text" type="xstring" value="Select model cols"/>
+        <entry key="contentType" type="xstring" value="text/plain"/>
+        <entry key="bgcolor" type="xint" value="16777215"/>
+        <entry key="x-coordinate" type="xint" value="0"/>
+        <entry key="y-coordinate" type="xint" value="0"/>
+        <entry key="width" type="xint" value="0"/>
+        <entry key="height" type="xint" value="0"/>
+        <entry key="alignment" type="xstring" value="CENTER"/>
+        <entry key="borderSize" type="xint" value="0"/>
+        <entry key="borderColor" type="xint" value="0"/>
+        <entry key="defFontSize" type="xint" value="-1"/>
+        <entry key="annotation-version" type="xint" value="20230412"/>
+        <config key="styles"/>
+    </config>
     <entry key="customDescription" type="xstring" isnull="true" value=""/>
     <entry key="state" type="xstring" value="EXECUTED"/>
     <entry key="factory" type="xstring" value="org.knime.base.node.preproc.filter.column.DataColumnSpecFilterNodeFactory"/>
@@ -102,12 +111,12 @@
             <entry key="index" type="xint" value="1"/>
             <entry key="port_spec_class" type="xstring" value="org.knime.core.data.DataTableSpec"/>
             <entry key="port_object_class" type="xstring" value="org.knime.core.node.BufferedDataTable"/>
-            <entry key="port_object_summary" type="xstring" value="Rows: 380, Cols: 13"/>
+            <entry key="port_object_summary" type="xstring" value="Rows: 380, Cols: 11"/>
             <entry key="port_dir_location" type="xstring" value="port_1"/>
         </config>
     </config>
     <config key="filestores">
         <entry key="file_store_location" type="xstring" isnull="true" value=""/>
-        <entry key="file_store_id" type="xstring" value="f3a8af39-34e1-445f-8617-01a91e545d4f"/>
+        <entry key="file_store_id" type="xstring" value="3eb4e2b7-ee1a-4b14-9301-d19a2fdfe778"/>
     </config>
 </config>

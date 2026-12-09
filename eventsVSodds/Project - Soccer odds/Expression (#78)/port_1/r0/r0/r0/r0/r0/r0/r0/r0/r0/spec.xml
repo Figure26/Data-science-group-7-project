@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <config xmlns="http://www.knime.org/2008/09/XMLConfig" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.knime.org/2008/09/XMLConfig http://www.knime.org/XMLConfig_2008_09.xsd" key="spec.xml">
     <entry key="spec_name" type="xstring" value="default"/>
-    <entry key="number_columns" type="xint" value="45"/>
+    <entry key="number_columns" type="xint" value="39"/>
     <config key="column_spec_0">
         <entry key="column_name" type="xstring" value="fav_won"/>
         <config key="element_names">
@@ -478,31 +478,6 @@
         <config key="meta_data"/>
     </config>
     <config key="column_spec_19">
-        <entry key="column_name" type="xstring" value="pass_final_3rd"/>
-        <config key="element_names">
-            <entry key="array-size" type="xint" value="0"/>
-        </config>
-        <config key="column_type">
-            <entry key="cell_class" type="xstring" value="org.knime.core.data.def.IntCell"/>
-        </config>
-        <config key="column_domain">
-            <config key="lower_bound">
-                <entry key="datacell" type="xstring" value="org.knime.core.data.def.IntCell"/>
-                <config key="org.knime.core.data.def.IntCell">
-                    <entry key="IntCell" type="xint" value="15"/>
-                </config>
-            </config>
-            <config key="upper_bound">
-                <entry key="datacell" type="xstring" value="org.knime.core.data.def.IntCell"/>
-                <config key="org.knime.core.data.def.IntCell">
-                    <entry key="IntCell" type="xint" value="147"/>
-                </config>
-            </config>
-        </config>
-        <config key="column_properties"/>
-        <config key="meta_data"/>
-    </config>
-    <config key="column_spec_20">
         <entry key="column_name" type="xstring" value="duel_won"/>
         <config key="element_names">
             <entry key="array-size" type="xint" value="0"/>
@@ -527,32 +502,7 @@
         <config key="column_properties"/>
         <config key="meta_data"/>
     </config>
-    <config key="column_spec_21">
-        <entry key="column_name" type="xstring" value="high_recovery"/>
-        <config key="element_names">
-            <entry key="array-size" type="xint" value="0"/>
-        </config>
-        <config key="column_type">
-            <entry key="cell_class" type="xstring" value="org.knime.core.data.def.IntCell"/>
-        </config>
-        <config key="column_domain">
-            <config key="lower_bound">
-                <entry key="datacell" type="xstring" value="org.knime.core.data.def.IntCell"/>
-                <config key="org.knime.core.data.def.IntCell">
-                    <entry key="IntCell" type="xint" value="0"/>
-                </config>
-            </config>
-            <config key="upper_bound">
-                <entry key="datacell" type="xstring" value="org.knime.core.data.def.IntCell"/>
-                <config key="org.knime.core.data.def.IntCell">
-                    <entry key="IntCell" type="xint" value="18"/>
-                </config>
-            </config>
-        </config>
-        <config key="column_properties"/>
-        <config key="meta_data"/>
-    </config>
-    <config key="column_spec_22">
+    <config key="column_spec_20">
         <entry key="column_name" type="xstring" value="red_card"/>
         <config key="element_names">
             <entry key="array-size" type="xint" value="0"/>
@@ -577,7 +527,7 @@
         <config key="column_properties"/>
         <config key="meta_data"/>
     </config>
-    <config key="column_spec_23">
+    <config key="column_spec_21">
         <entry key="column_name" type="xstring" value="pass_acc"/>
         <config key="element_names">
             <entry key="array-size" type="xint" value="0"/>
@@ -602,7 +552,7 @@
         <config key="column_properties"/>
         <config key="meta_data"/>
     </config>
-    <config key="column_spec_24">
+    <config key="column_spec_22">
         <entry key="column_name" type="xstring" value="teamId_und"/>
         <config key="element_names">
             <entry key="array-size" type="xint" value="0"/>
@@ -627,7 +577,7 @@
         <config key="column_properties"/>
         <config key="meta_data"/>
     </config>
-    <config key="column_spec_25">
+    <config key="column_spec_23">
         <entry key="column_name" type="xstring" value="Pass_und"/>
         <config key="element_names">
             <entry key="array-size" type="xint" value="0"/>
@@ -652,7 +602,7 @@
         <config key="column_properties"/>
         <config key="meta_data"/>
     </config>
-    <config key="column_spec_26">
+    <config key="column_spec_24">
         <entry key="column_name" type="xstring" value="Duel_und"/>
         <config key="element_names">
             <entry key="array-size" type="xint" value="0"/>
@@ -677,7 +627,7 @@
         <config key="column_properties"/>
         <config key="meta_data"/>
     </config>
-    <config key="column_spec_27">
+    <config key="column_spec_25">
         <entry key="column_name" type="xstring" value="Foul_und"/>
         <config key="element_names">
             <entry key="array-size" type="xint" value="0"/>
@@ -702,7 +652,7 @@
         <config key="column_properties"/>
         <config key="meta_data"/>
     </config>
-    <config key="column_spec_28">
+    <config key="column_spec_26">
         <entry key="column_name" type="xstring" value="Free Kick_und"/>
         <config key="element_names">
             <entry key="array-size" type="xint" value="0"/>
@@ -727,7 +677,7 @@
         <config key="column_properties"/>
         <config key="meta_data"/>
     </config>
-    <config key="column_spec_29">
+    <config key="column_spec_27">
         <entry key="column_name" type="xstring" value="Shot_und"/>
         <config key="element_names">
             <entry key="array-size" type="xint" value="0"/>
@@ -752,7 +702,7 @@
         <config key="column_properties"/>
         <config key="meta_data"/>
     </config>
-    <config key="column_spec_30">
+    <config key="column_spec_28">
         <entry key="column_name" type="xstring" value="Save attempt_und"/>
         <config key="element_names">
             <entry key="array-size" type="xint" value="0"/>
@@ -777,7 +727,7 @@
         <config key="column_properties"/>
         <config key="meta_data"/>
     </config>
-    <config key="column_spec_31">
+    <config key="column_spec_29">
         <entry key="column_name" type="xstring" value="Others on the ball_und"/>
         <config key="element_names">
             <entry key="array-size" type="xint" value="0"/>
@@ -802,7 +752,7 @@
         <config key="column_properties"/>
         <config key="meta_data"/>
     </config>
-    <config key="column_spec_32">
+    <config key="column_spec_30">
         <entry key="column_name" type="xstring" value="Interruption_und"/>
         <config key="element_names">
             <entry key="array-size" type="xint" value="0"/>
@@ -827,7 +777,7 @@
         <config key="column_properties"/>
         <config key="meta_data"/>
     </config>
-    <config key="column_spec_33">
+    <config key="column_spec_31">
         <entry key="column_name" type="xstring" value="Goalkeeper leaving line_und"/>
         <config key="element_names">
             <entry key="array-size" type="xint" value="0"/>
@@ -852,7 +802,7 @@
         <config key="column_properties"/>
         <config key="meta_data"/>
     </config>
-    <config key="column_spec_34">
+    <config key="column_spec_32">
         <entry key="column_name" type="xstring" value="Offside_und"/>
         <config key="element_names">
             <entry key="array-size" type="xint" value="0"/>
@@ -877,7 +827,7 @@
         <config key="column_properties"/>
         <config key="meta_data"/>
     </config>
-    <config key="column_spec_35">
+    <config key="column_spec_33">
         <entry key="column_name" type="xstring" value="shot_on_target_und"/>
         <config key="element_names">
             <entry key="array-size" type="xint" value="0"/>
@@ -902,7 +852,7 @@
         <config key="column_properties"/>
         <config key="meta_data"/>
     </config>
-    <config key="column_spec_36">
+    <config key="column_spec_34">
         <entry key="column_name" type="xstring" value="shot_in_box_und"/>
         <config key="element_names">
             <entry key="array-size" type="xint" value="0"/>
@@ -927,7 +877,7 @@
         <config key="column_properties"/>
         <config key="meta_data"/>
     </config>
-    <config key="column_spec_37">
+    <config key="column_spec_35">
         <entry key="column_name" type="xstring" value="pass_accurate_und"/>
         <config key="element_names">
             <entry key="array-size" type="xint" value="0"/>
@@ -952,32 +902,7 @@
         <config key="column_properties"/>
         <config key="meta_data"/>
     </config>
-    <config key="column_spec_38">
-        <entry key="column_name" type="xstring" value="pass_final_3rd_und"/>
-        <config key="element_names">
-            <entry key="array-size" type="xint" value="0"/>
-        </config>
-        <config key="column_type">
-            <entry key="cell_class" type="xstring" value="org.knime.core.data.def.IntCell"/>
-        </config>
-        <config key="column_domain">
-            <config key="lower_bound">
-                <entry key="datacell" type="xstring" value="org.knime.core.data.def.IntCell"/>
-                <config key="org.knime.core.data.def.IntCell">
-                    <entry key="IntCell" type="xint" value="15"/>
-                </config>
-            </config>
-            <config key="upper_bound">
-                <entry key="datacell" type="xstring" value="org.knime.core.data.def.IntCell"/>
-                <config key="org.knime.core.data.def.IntCell">
-                    <entry key="IntCell" type="xint" value="147"/>
-                </config>
-            </config>
-        </config>
-        <config key="column_properties"/>
-        <config key="meta_data"/>
-    </config>
-    <config key="column_spec_39">
+    <config key="column_spec_36">
         <entry key="column_name" type="xstring" value="duel_won_und"/>
         <config key="element_names">
             <entry key="array-size" type="xint" value="0"/>
@@ -1002,32 +927,7 @@
         <config key="column_properties"/>
         <config key="meta_data"/>
     </config>
-    <config key="column_spec_40">
-        <entry key="column_name" type="xstring" value="high_recovery_und"/>
-        <config key="element_names">
-            <entry key="array-size" type="xint" value="0"/>
-        </config>
-        <config key="column_type">
-            <entry key="cell_class" type="xstring" value="org.knime.core.data.def.IntCell"/>
-        </config>
-        <config key="column_domain">
-            <config key="lower_bound">
-                <entry key="datacell" type="xstring" value="org.knime.core.data.def.IntCell"/>
-                <config key="org.knime.core.data.def.IntCell">
-                    <entry key="IntCell" type="xint" value="0"/>
-                </config>
-            </config>
-            <config key="upper_bound">
-                <entry key="datacell" type="xstring" value="org.knime.core.data.def.IntCell"/>
-                <config key="org.knime.core.data.def.IntCell">
-                    <entry key="IntCell" type="xint" value="18"/>
-                </config>
-            </config>
-        </config>
-        <config key="column_properties"/>
-        <config key="meta_data"/>
-    </config>
-    <config key="column_spec_41">
+    <config key="column_spec_37">
         <entry key="column_name" type="xstring" value="red_card_und"/>
         <config key="element_names">
             <entry key="array-size" type="xint" value="0"/>
@@ -1052,7 +952,7 @@
         <config key="column_properties"/>
         <config key="meta_data"/>
     </config>
-    <config key="column_spec_42">
+    <config key="column_spec_38">
         <entry key="column_name" type="xstring" value="pass_acc_und"/>
         <config key="element_names">
             <entry key="array-size" type="xint" value="0"/>
@@ -1071,56 +971,6 @@
                 <entry key="datacell" type="xstring" value="org.knime.core.data.def.DoubleCell"/>
                 <config key="org.knime.core.data.def.DoubleCell">
                     <entry key="DoubleCell" type="xdouble" value="0.935515873015873"/>
-                </config>
-            </config>
-        </config>
-        <config key="column_properties"/>
-        <config key="meta_data"/>
-    </config>
-    <config key="column_spec_43">
-        <entry key="column_name" type="xstring" value="pass_diff"/>
-        <config key="element_names">
-            <entry key="array-size" type="xint" value="0"/>
-        </config>
-        <config key="column_type">
-            <entry key="cell_class" type="xstring" value="org.knime.core.data.def.LongCell"/>
-        </config>
-        <config key="column_domain">
-            <config key="lower_bound">
-                <entry key="datacell" type="xstring" value="org.knime.core.data.def.LongCell"/>
-                <config key="org.knime.core.data.def.LongCell">
-                    <entry key="LongCell" type="xlong" value="-416"/>
-                </config>
-            </config>
-            <config key="upper_bound">
-                <entry key="datacell" type="xstring" value="org.knime.core.data.def.LongCell"/>
-                <config key="org.knime.core.data.def.LongCell">
-                    <entry key="LongCell" type="xlong" value="825"/>
-                </config>
-            </config>
-        </config>
-        <config key="column_properties"/>
-        <config key="meta_data"/>
-    </config>
-    <config key="column_spec_44">
-        <entry key="column_name" type="xstring" value="foul_diff"/>
-        <config key="element_names">
-            <entry key="array-size" type="xint" value="0"/>
-        </config>
-        <config key="column_type">
-            <entry key="cell_class" type="xstring" value="org.knime.core.data.def.LongCell"/>
-        </config>
-        <config key="column_domain">
-            <config key="lower_bound">
-                <entry key="datacell" type="xstring" value="org.knime.core.data.def.LongCell"/>
-                <config key="org.knime.core.data.def.LongCell">
-                    <entry key="LongCell" type="xlong" value="-17"/>
-                </config>
-            </config>
-            <config key="upper_bound">
-                <entry key="datacell" type="xstring" value="org.knime.core.data.def.LongCell"/>
-                <config key="org.knime.core.data.def.LongCell">
-                    <entry key="LongCell" type="xlong" value="12"/>
                 </config>
             </config>
         </config>

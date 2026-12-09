@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <config xmlns="http://www.knime.org/2008/09/XMLConfig" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.knime.org/2008/09/XMLConfig http://www.knime.org/XMLConfig_2008_09.xsd" key="table_meta_info">
-    <entry key="table_ID" type="xint" value="2984"/>
+    <entry key="table_ID" type="xint" value="4035"/>
     <entry key="table_type" type="xstring" value="extension_table"/>
     <config key="table_references">
         <entry key="array-size" type="xint" value="2"/>
@@ -12,14 +12,14 @@
         <config key="schema"/>
         <config key="REF_TABLES">
             <entry key="array-size" type="xint" value="2"/>
-            <entry key="0" type="xint" value="2980"/>
-            <entry key="1" type="xint" value="2982"/>
+            <entry key="0" type="xint" value="4031"/>
+            <entry key="1" type="xint" value="4033"/>
         </config>
         <entry key="size" type="xlong" value="380"/>
         <config key="REF_TABLE_IDS">
             <entry key="array-size" type="xint" value="2"/>
-            <entry key="0" type="xstring" value="84a79d38-8420-4445-850f-e59e1fd389ce"/>
-            <entry key="1" type="xstring" value="a18afb0e-2f41-43c2-96b6-5dc8af163c5c"/>
+            <entry key="0" type="xstring" value="02bbd4f9-e060-43f0-b8b9-d75b7f5f1bc3"/>
+            <entry key="1" type="xstring" value="cfcfd532-00e9-44f2-a70f-c51ba2d7f5c6"/>
         </config>
         <config key="virtual_table_fragment_5_1">
             <entry key="version" type="xint" value="1"/>
@@ -27,7 +27,7 @@
                 <config key="0">
                     <entry key="type" type="xstring" value="SOURCE"/>
                     <config key="internal">
-                        <entry key="identifier" type="xstring" value="a18afb0e-2f41-43c2-96b6-5dc8af163c5c"/>
+                        <entry key="identifier" type="xstring" value="cfcfd532-00e9-44f2-a70f-c51ba2d7f5c6"/>
                     </config>
                 </config>
                 <config key="1">
@@ -42,7 +42,7 @@
                 <config key="2">
                     <entry key="type" type="xstring" value="SOURCE"/>
                     <config key="internal">
-                        <entry key="identifier" type="xstring" value="84a79d38-8420-4445-850f-e59e1fd389ce"/>
+                        <entry key="identifier" type="xstring" value="02bbd4f9-e060-43f0-b8b9-d75b7f5f1bc3"/>
                     </config>
                 </config>
                 <config key="3">

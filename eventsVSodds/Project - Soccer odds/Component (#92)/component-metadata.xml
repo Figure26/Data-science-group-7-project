@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component-metadata content-type="text/plain" xmlns="http://www.knime.org/core/node/workflow/metadata/v1.0">
+    <last-modified>2026-12-03T09:58:36.184+01:00</last-modified>
+    <description>Project dashboard: model comparison, feature importance and shots-on-target effect.</description>
+    <in-ports>
+        <port name="SoT win rate per bin"/>
+        <port name="Final model coefficients"/>
+        <port name="CV model accuracies"/>
+        <port name="Baseline win rate"/>
+    </in-ports>
+    <out-ports/>
+</component-metadata>
